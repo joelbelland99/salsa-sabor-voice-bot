@@ -1,0 +1,5 @@
+flask
+python-dotenv
+twilio==9.*
+openai>=1.0.0
+gunicorn

@@ -1,0 +1,21 @@
+{
+  "tacos_individual": {
+    "chicken_taco": 5.5,
+    "shredded_beef_taco": 5.5,
+    "asada_taco": 6.0,
+    "carnitas_taco": 5.5,
+    "fish_taco": 5.5,
+    "chorizo_taco": 5.5,
+    "veggie_taco": 4.5,
+    "house_or_mix_taco": 6.95
+  },
+  "burritos": {
+    "chicken_burrito": 16.0,
+    "shredded_beef_burrito": 17.5,
+    "chorizo_burrito": 17.5,
+    "carnitas_burrito": 17.5,
+    "fish_burrito": 17.5,
+    "veggie_burrito": 15.0,
+    "house_or_mix_burrito": 19.99
+  }
+}
